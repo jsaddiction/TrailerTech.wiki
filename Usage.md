@@ -1,1 +1,3 @@
-## How to use this script
+## Usage
+- [Calling from Radarr]()
+- [Command Line]()
