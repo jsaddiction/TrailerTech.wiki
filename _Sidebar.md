@@ -1,5 +1,5 @@
 ## [Intro](https://github.com/jsaddiction/TrailerTech/wiki)
-## [How It Works]()
+## [How It Works](https://github.com/jsaddiction/TrailerTech/wiki/How-It-works)
 ## Installation
  - [Manual]()
  - [The Easy Way]()
