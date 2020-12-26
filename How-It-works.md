@@ -1,0 +1,6 @@
+## How it works
+Given an individual movie directory by the command line or by Radarr's environment variable, TrailerTech parses the info within that directory looking for video files and NFO files.  Using FFPROBE and file naming schemes, the video files are parsed to determine if that file is a movie or a trailer.  Data such as title, year, IMDB and TMDB IDs, are extracted from the NFO file. 
+
+Once all the required data has been collected, calls to [TMDB](https://www.themoviedb.org) and [APPLE Trailers](https://trailers.apple.com) are made which collect any downloadable links that meet the criteria set in your `settings.ini file`.  Starting with Apple, if enabled, an attempt is made to download each link into the `/downloaders/downloads/` directory in the root of this script.  If the download succeeds this new trailer is then moved to the appropriate location within your movie directory.  Once these operations are complete, a cleanup is initiated to remove any files in the `/downloaders/downloads/` directory just to ensure no disk space is wasted. 
+
+If you encounter a problematic movie directory you can call this script by the command line passing arguments which override the search criteria generated from NFO and file name parsing.
