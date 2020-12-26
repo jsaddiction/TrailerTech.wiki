@@ -1,4 +1,4 @@
-The bash script `Install_TrailerTech.sh` in the root of this repo was created with the intention of being run upon docker container creation.  If you run [Radarr](https://docs.linuxserver.io/images/docker-radarr) using the LinuxServer.io image some of the work has been done for you.  Follow the instructions below to add this automation.  If you are running Radarr differently you may need to [Manual Install]().
+The bash script `Install_TrailerTech.sh` in the root of this repo was created with the intention of being run upon docker container creation.  If you run [Radarr](https://docs.linuxserver.io/images/docker-radarr) using the LinuxServer.io image some of the work has been done for you.  Follow the instructions below to add this automation.  If you are running Radarr differently you may need to [Manual Install](https://github.com/jsaddiction/TrailerTech/wiki/Manual-Install).
 
 ### LinuxServer.io auto install script implementation
 1. In the `/config` directory of the container create a directory named `/custom-cont-init.d`
