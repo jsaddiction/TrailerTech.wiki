@@ -1,5 +1,3 @@
-# TrailerTech wiki!
-
 ## What is it
 This script is your answer to curating locally stored trailers for your movie library.  TrailerTech can be called from the CLI using arguments or directly from [Radarr](https://github.com/Radarr/Radarr) as a post processing script leveraging the environment variables set during a download event.
 
