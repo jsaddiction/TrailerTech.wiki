@@ -7,3 +7,4 @@
 ## [Usage](https://github.com/jsaddiction/TrailerTech/wiki/Usage)
  - [Command Line](https://github.com/jsaddiction/TrailerTech/wiki/Command-Line)
  - [Radarr Integration](https://github.com/jsaddiction/TrailerTech/wiki/Radarr-Integration)
+## [Adding Trailers To TMDB](https://github.com/jsaddiction/TrailerTech/wiki/Adding-Trailers-To-TMDB)
