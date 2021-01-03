@@ -7,9 +7,11 @@ Utilizing the CLI is a bit more powerful as it allows you to override certain fu
  - `-r` Optional: Recursive.  Use this to scan an entire library
  - `-t` Optional: Title. Use this to force a title (Must be used with year)
  - `-y` Optional: Year. Use this to force a year (Must be used with title)
+ - `-q` Optional: Quiet. Use this to limit stdout messages to only post scan stats (useful for cron jobs)
  - `-imdb` Optional: IMDB id. Use this to force an IMDBid
  - `-tmdb` Optional: TMDB id. Use this to force a TMDBid
  - `--use_threads` Optional: Threads. Use this with recursive mode to speed up processing time. (careful this can be resource intensive)
+ - `--delete_corrupt` Optional: Check for corruption in your local trailers, remove them, then attempt to download a new one.
 
 ***
 
