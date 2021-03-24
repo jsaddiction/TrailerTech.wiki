@@ -17,3 +17,8 @@ _This must be done every time you rebuild the container_
 * `mkdir -p /config/scripts/TrailerTech`
 * `git clone https://github.com/jsaddiction/TrailerTech.git /config/scripts/TrailerTech`
 * `sh /config/scripts/TrailerTech/Install_TrailerTech.sh`
+
+### Debian one liner install
+_This must also be done every time the container is built_
+execute the following command once your container is up and functioning:
+* `docker exec radarr2 bash -c "apt update -y ; apt install git python3 python3-pip ffmpeg -yq ; mkdir -p /config/scripts/TrailerTech ; git clone https://github.com/jsaddiction/TrailerTech.git /config/scripts/TrailerTech ; sh /config/scripts/TrailerTech/Install_TrailerTech.sh"`
