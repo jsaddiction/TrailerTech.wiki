@@ -1,7 +1,8 @@
 The bash script `Install_TrailerTech.sh` in the root of this repo was created with the intention of being run upon docker container creation.  If you run [Radarr](https://docs.linuxserver.io/images/docker-radarr) using the LinuxServer.io image some of the work has been done for you.  Follow the instructions below to add this automation.  If you are running Radarr differently you may need to [Manual Install](https://github.com/jsaddiction/TrailerTech/wiki/Manual-Install).
 
 ### LinuxServer.io auto install script implementation
-1. In the `/config` directory of the container create a directory named `/custom-cont-init.d`
+1. In your docker-compose file map a directory of your choosing to `/custom-cont-init.d`. ex `/docker/radarr/startup-scripts:/custom-cont-init.d`
+1.a. `/custom-cont-init.d` can not be located within the `/config` directory and must be mapped separately in your docker-compose file.
 2. Within that directory create a file named `Install_TrailerTech.sh`
 3. Copy the contents of 'Install_TrailerTech.sh` in this repo to the file you just created
 4. Adjust the settings to your liking at the start of that file.  By default PUID and PGID are the same as the container. Change the install location if needed.
